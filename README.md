@@ -6,7 +6,7 @@ I'm a senior year computer science student currently working on my thesis and bu
 
 ## 🧠 About Me
 
--  Final-year CS student
+-  Cs Graduate
 -  Currently learning **React** and diving deeper into **JavaScript**
 -  Comfortable with **Python**, **JavaScript**, **HTML**, and **CSS**
 -  Working on my **thesis** and growing my developer portfolio
