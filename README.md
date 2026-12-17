@@ -1,68 +1,48 @@
-# 👋 Hi, I'm Spyros
+# Hi, I'm Spyridon Politis
 
-I'm a senior year computer science student currently working on my thesis and building a strong foundation in web development.
+I'm a Computer Science graduate from Ionian University, Greece, with an interest in software development, game development and automation.
 
----
+I enjoy building practical applications, experimenting with game mechanics and learning new technologies through personal projects.
 
-## 🧠 About Me
+## Education
 
--  Cs Graduate
--  Currently learning **React** and diving deeper into **JavaScript**
--  Comfortable with **Python**, **JavaScript**, **HTML**, and **CSS**
--  Working on my **thesis** and growing my developer portfolio
+- Bachelor's Degree in Computer Science — Ionian University (2025)
+- Final grade: 7.34/10 (Very Good)
+- Certificate of Pedagogical and Teaching Competence
+- English proficiency: C2
 
----
+## Technical Skills
 
-## 🛠️ Tech Stack
+- **Languages:** Java, JavaScript
+- **Technologies:** React, Node.js, discord.js
+- **Web Development:** REST APIs, JSON, AJAX
+- **Game Development:** Minecraft plugin development
+- **Other:** Browser extensions, technical documentation and LLMs
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React (Learning)](https://img.shields.io/badge/React-Learning-61DAFB?style=flat&logo=react&logoColor=white)
-
----
-
-## 🔥 Featured Projects
+## Selected Projects
 
 ### [AdventoriaMetrics](https://github.com/Spolkip/AdventoriaMetrics)
-A React and Js app that uses discord servers to get data can display them on website. Built with Tailwind CSS and JS.
+A web application for displaying and analysing Discord server data.
 
-> Want to see more? Check my pinned repos or explore my GitHub!
+### [Choose_Class](https://github.com/Spolkip/Choose_Class)
+A Java-based Minecraft plugin project.
 
----
+### [BetterRPG](https://github.com/Spolkip/BetterRPG)
+An experimental RPG project exploring character progression, inventory and economy systems.
 
-## 🎯 Currently Learning
+### [SortingAlgorithms](https://github.com/Spolkip/SortingAlgorithms)
+A project exploring sorting algorithms, visualisation and performance analysis.
 
-- React and React Hooks
-- JavaScript ES6+ best practices
-- GitHub Actions & CI/CD
-- DevOps basics and Docker
+## Professional Experience
 
----
+Completed a software development internship at TechWithoutBorders, working with low-code frontend development and technical documentation related to large language models.
 
-## 📈 GitHub Stats
+## Current Goals
 
-![Spyros' GitHub stats](https://github-readme-stats.vercel.app/api?username=Spolkip&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Spolkip&layout=compact)
-![GitHub Streak](https://streak-stats.demolab.com/?user=Spolkip&theme=default)
+- Improve my software architecture and testing skills.
+- Develop maintainable and well-documented applications.
+- Gain professional experience in software and game development.
 
----
+## Contact
 
-## 📬 Connect with Me
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:spolkip@gmail.com)
-
-> If you're into clean code, creative projects, or want to collaborate — let's connect!
-
----
-
-## ⚡ Fun Facts
-
-- 🧠 I love solving logical puzzles and debugging code
-- 🎮 Gamer and game-dev enthusiast
-- ☕ Runs on code and monster
-
----
-
-> 🚀 *"Building today, learning always."*
+[LinkedIn](https://linkedin.com/in/spiros-politis-81b02727b)
